@@ -2,7 +2,7 @@
 
 Where and why do online orders arrive late? An operations analysis of ~99,000 real orders from Olist, a Brazilian e-commerce marketplace (2016–2018), done with SQL Server and presented in a Power BI dashboard.
 
-![Dashboard](images/dashboard.png)
+![Dashboard](dashboard.png)
 
 ## Key findings
 
