@@ -29,17 +29,16 @@ Where and why do online orders arrive late? An operations analysis of ~99,000 re
 ## Repository
 
 ```
-sql/
-  01_cleaning.sql            text → datetime, clean orders table
-  02_on_time_rate.sql        Q1 on-time rate, avg delivery time
-  03_monthly_late_trend.sql  Q2 late rate by month
-  04_late_by_state.sql       Q3 late rate by customer state
-  05_delay_by_stage.sql      Q4 approval / seller / carrier stage durations
-  06_seller_ranking.sql      Q5 sellers ranked by late rate (RANK)
-  07_monthly_growth.sql      Q6 monthly orders, revenue, MoM growth (LAG)
-  08_powerbi_export.sql      flat table for Power BI
+01_cleaning.sql            text → datetime, clean orders table
+02_on_time_rate.sql        Q1 on-time rate, avg delivery time
+03_monthly_late_trend.sql  Q2 late rate by month
+04_late_by_state.sql       Q3 late rate by customer state
+05_delay_by_stage.sql      Q4 approval / seller / carrier stage durations
+06_seller_ranking.sql      Q5 sellers ranked by late rate (RANK)
+07_monthly_growth.sql      Q6 monthly orders, revenue, MoM growth (LAG)
+08_powerbi_export.sql      flat table for Power BI
 olist_operations_dashboard.pbix
-images/dashboard.png
+dashboard.png
 ```
 
 ## Limitations
